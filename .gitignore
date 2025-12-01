@@ -1,0 +1,41 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.melos/
+.idea/
+.metadata
+
+# Platform folders
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+
+# VSCode & IntelliJ
+.vscode/
+*.iml
+
+# Logs & temp
+*.log
+*.tmp
+
+# Others
+.flutter-plugins
+.flutter-plugins-dependencies
+generated_plugin_registrant.dart
+
+# Exclude system files
+.DS_Store
+Thumbs.db
+
+# ----- DO NOT IGNORE -----
+!lib/**
+!assets/**
+!pubspec.yaml
+!pubspec.lock
+!README.md
